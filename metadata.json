@@ -1,0 +1,6 @@
+{
+  "name": "منصة وتد لتعلم برمجة الويب",
+  "description": "منصة تعليمية تفاعلية لتعلم HTML و CSS و JavaScript بشروحات مبسطة، ومحاكيات بصرية متحركة، وتمارين وأسئلة تفاعلية بعد كل درس.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
